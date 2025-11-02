@@ -1,0 +1,8 @@
+fastapi[all]==0.110.1
+uvicorn==0.29.0
+pydantic==2.7.4
+python-dateutil==2.9.0
+pytz==2024.1
+requests==2.31.0
+beautifulsoup4==4.12.3
+loguru==0.7.2
